@@ -1,3 +1,14 @@
 {
-  "entries": []
+  "entries": [
+    {
+      "path": "América Norte/Canada",
+      "pinPos": {
+        "x": 0.04399999976158142,
+        "y": -0.0020000000949949026,
+        "z": 0.039000000804662704
+      },
+      "files": [],
+      "remainingAutoRefreshes": 2
+    }
+  ]
 }
